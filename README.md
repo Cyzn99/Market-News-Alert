@@ -75,10 +75,10 @@ Create a `.env` file in the project root directory.
 Add the following configuration:
 
 ```env
-NEWS_API_KEY= YOUR APIKEY
-DISCORD_TOKEN= YOUR DISCORD TOKEN
-CHANNEL_ID= YOUR DISCORD CHANNEL ID
-GEMINI_API_KEY= YOUR APIKEY
+NEWS_API_KEY= YOUR_APIKEY
+DISCORD_TOKEN= YOUR_DISCORD_TOKEN
+CHANNEL_ID= YOUR_DISCORD_CHANNEL_ID
+GEMINI_API_KEY= YOUR_APIKEY
 ```
 
 Replace each placeholder with the corresponding credentials.
